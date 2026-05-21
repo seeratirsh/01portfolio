@@ -1,5 +1,5 @@
 export const personal = {
-  name: "Seerat Irsh",
+  name: "Seerat Irshad",
   title: "Full Stack Developer",
   subtitle: "ECE Engineer · MERN Stack · SDE Aspirant",
   tagline: "Building scalable web apps from New Delhi",
